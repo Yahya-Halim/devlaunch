@@ -1,6 +1,10 @@
 # DevLaunch
 
 A free junior software development course you can finish and take to market.
+
+- Live site: <https://devlaunch-course.netlify.app>
+- Source: <https://github.com/Yahya-Halim/devlaunch>
+
 Six tracks, 24 modules and 23 hands-on projects take someone from "what happens
 when you open a website" to a portfolio, a job-search process and interview
 practice. No account, no paywall, no backend: progress is saved in the browser.
@@ -86,6 +90,17 @@ favicon artwork.
   `Logo`.
 - `src/styles.css` holds the teal page, card surfaces, radii, shadows and
   motion tokens. There are no photos; imagery is lucide icons and CSS.
+
+## Deploy to Netlify
+
+`netlify.toml` builds with `npm run build` and publishes `dist/client`, and
+redirects every route to `index.html` (the app is client-side). To ship a new
+version from this folder:
+
+```sh
+bun run build
+netlify deploy --prod --dir=dist/client
+```
 
 ## Deploy with Freebuff Sites
 
